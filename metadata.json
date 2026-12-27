@@ -1,0 +1,6 @@
+{
+  "name": "AI Library",
+  "description": "One place. Every AI tool. An intelligent AI tool discovery platform that understands your task and recommends verified Free, Free Trial, and Premium AI tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
